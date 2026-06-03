@@ -1,0 +1,6 @@
+{
+  "name": "Sustainable Harvest Communities",
+  "description": "Empowering vulnerable communities through sustainable livelihood, education, and social support programs based in Kakuma, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
